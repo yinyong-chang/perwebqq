@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>殷永昌 | 產學合作專案成果展示</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Space Grotesk', 'Noto Sans TC', sans-serif;
+            background-color: #fafafa;
+            color: #111;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #e2e8f0 0%, #fafafa 60%);
+        }
+
+        .stat-card {
+            border-left: 4px solid #000;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateX(10px);
+            background: #000;
+            color: #fff;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .step-number {
+            font-family: 'Space Grotesk', sans-serif;
+            -webkit-text-stroke: 1px #000;
+            color: transparent;
+            font-size: 4rem;
+            line-height: 1;
+        }
+
+        .upload-zone {
+            border: 2px dashed #000;
+            background-image: radial-gradient(#000 1px, transparent 1px);
+            background-size: 20px 20px;
+            background-color: rgba(0,0,0,0.02);
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-up { animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    </style>
+</head>
+<body class="hero-gradient">
+
+    <!-- 頂部導航 -->
+    <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-xl border-b border-black/5">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="bg-black text-white px-3 py-1 font-bold tracking-tighter text-xl">YC</div>
+                <div class="hidden sm:block">
+                    <div class="text-xs font-black uppercase tracking-widest text-gray-400">Collaborative</div>
+                    <div class="text-sm font-bold">產學合作平台</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-8 text-sm font-bold uppercase tracking-widest">
+                <a href="#about" class="hover:line-through">關於永昌</a>
+                <a href="#projects" class="hover:line-through">合作實績</a>
+                <a href="#process" class="hover:line-through">技術流程</a>
+                <a href="#delivery" class="bg-black text-white px-6 py-2 rounded-full hover:invert transition-all">報告交付</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄展示區 -->
+    <header id="about" class="pt-40 pb-24 px-8">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-16 items-center">
+            <div class="lg:col-span-7 animate-up">
+                <div class="inline-block px-4 py-1 border border-black rounded-full text-xs font-bold mb-6">
+                    NPUST IM × INDUSTRY COLLABORATION
+                </div>
+                <h1 class="text-6xl md:text-8xl font-bold leading-none tracking-tighter mb-8">
+                    數據驅動<br>產線變革
+                </h1>
+                <p class="text-xl text-gray-600 max-w-xl mb-10 leading-relaxed">
+                    我是 <span class="text-black font-bold">殷永昌</span>。致力於將屏科大工管系的學術研究與企業實務接軌，透過工作研究、精實生產與自動化整合，為合作夥伴創造實質的生產價值。
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <div class="flex -space-x-3">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=1" class="w-12 h-12 rounded-full border-2 border-white bg-gray-200">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=2" class="w-12 h-12 rounded-full border-2 border-white bg-gray-200">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=3" class="w-12 h-12 rounded-full border-2 border-white bg-gray-200">
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <span class="text-sm font-bold">5+ 企業合作夥伴</span>
+                        <span class="text-xs text-gray-400">已交付 12 項優化專案</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-5 space-y-4 animate-up" style="animation-delay: 0.2s;">
+                <div class="stat-card p-8 shadow-sm">
+                    <div class="text-xs font-bold text-gray-400 mb-1">EFFICIENCY GAIN</div>
+                    <div class="text-4xl font-bold">+28.5%</div>
+                    <div class="text-sm mt-2 text-gray-500">平均製程節拍 (Cycle Time) 縮短</div>
+                </div>
+                <div class="stat-card p-8 shadow-sm">
+                    <div class="text-xs font-bold text-gray-400 mb-1">COST REDUCTION</div>
+                    <div class="text-4xl font-bold">NT$ 1.2M</div>
+                    <div class="text-sm mt-2 text-gray-500">專案預估年度節省成本</div>
+                </div>
+                <div class="stat-card p-8 shadow-sm">
+                    <div class="text-xs font-bold text-gray-400 mb-1">OEE IMPROVEMENT</div>
+                    <div class="text-4xl font-bold">+15.0%</div>
+                    <div class="text-sm mt-2 text-gray-500">設備綜合效率全面提升</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 合作案例展示 -->
+    <section id="projects" class="py-24 px-8 bg-black text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-20 flex flex-col md:flex-row justify-between items-end gap-6">
+                <h2 class="text-5xl font-bold tracking-tighter">合作實績<br><span class="text-gray-500">Case Studies</span></h2>
+                <div class="text-right">
+                    <p class="text-gray-400 max-w-xs text-sm">與多家在地製造業合作，針對組裝線、倉儲及品管流程進行深度優化。</p>
+                </div>
+            </div>
+
+            <div class="project-grid">
+                <!-- 專案一 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-video bg-gray-800 rounded-3xl overflow-hidden mb-6 relative">
+                        <div class="absolute inset-0 bg-cover bg-center opacity-40 group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800')"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="px-3 py-1 bg-white text-black text-[10px] font-black rounded-full uppercase mb-2 inline-block">Method Study</span>
+                            <h3 class="text-2xl font-bold">自動化產線平衡優化</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">針對某汽車零件供應商，利用工作研究手法解決瓶頸工作站，成功提升平衡率至 92%。</p>
+                </div>
+
+                <!-- 專案二 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-video bg-gray-800 rounded-3xl overflow-hidden mb-6 relative">
+                        <div class="absolute inset-0 bg-cover bg-center opacity-40 group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&q=80&w=800')"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="px-3 py-1 bg-white text-black text-[10px] font-black rounded-full uppercase mb-2 inline-block">Logistics</span>
+                            <h3 class="text-2xl font-bold">智慧倉儲動線重構</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">運用 SLP 系統設施規劃，減少物料搬運距離 40%，大幅降低無效動素損失。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技術流程 -->
+    <section id="process" class="py-24 px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-center text-4xl font-bold mb-20 tracking-tighter">專案執行 SOP</h2>
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="relative">
+                    <div class="step-number mb-4">01</div>
+                    <h4 class="font-bold text-xl mb-2">現場診斷</h4>
+                    <p class="text-sm text-gray-500">進駐產線進行動作觀察與 VSM 價值流圖繪製。</p>
+                </div>
+                <div class="relative">
+                    <div class="step-number mb-4">02</div>
+                    <h4 class="font-bold text-xl mb-2">數據採集</h4>
+                    <p class="text-sm text-gray-500">透過碼錶測時與工作抽樣蒐集原始數據。</p>
+                </div>
+                <div class="relative">
+                    <div class="step-number mb-4">03</div>
+                    <h4 class="font-bold text-xl mb-2">方案設計</h4>
+                    <p class="text-sm text-gray-500">應用 ECRS 法則與動作經濟原則設計新方案。</p>
+                </div>
+                <div class="relative">
+                    <div class="step-number mb-4">04</div>
+                    <h4 class="font-bold text-xl mb-2">落地實施</h4>
+                    <p class="text-sm text-gray-500">協助企業導入 SOP 並進行績效追蹤與驗收。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 專案交付系統 -->
+    <section id="delivery" class="py-32 px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white border-2 border-black p-12 rounded-[2rem] shadow-[20px_20px_0px_0px_rgba(0,0,0,1)]">
+                <div class="flex justify-between items-center mb-10">
+                    <div>
+                        <h2 class="text-3xl font-bold">專案成果交付</h2>
+                        <p class="text-gray-400 text-sm mt-1">產學合作夥伴專用檔案傳輸通道</p>
+                    </div>
+                    <i class="fas fa-shield-alt text-4xl text-gray-100"></i>
+                </div>
+
+                <form id="projectForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase mb-2">合作廠商</label>
+                            <input type="text" placeholder="輸入企業名稱" class="w-full border border-black/10 rounded-lg px-4 py-3 text-sm focus:border-black outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase mb-2">專案類別</label>
+                            <select class="w-full border border-black/10 rounded-lg px-4 py-3 text-sm focus:border-black outline-none bg-white">
+                                <option>工作研究優化專案</option>
+                                <option>精實生產診斷報告</option>
+                                <option>設施規劃提案書</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="dropBox" class="upload-zone py-16 rounded-2xl flex flex-col items-center justify-center cursor-pointer group transition-all">
+                        <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-upload"></i>
+                        </div>
+                        <p class="font-bold">上傳專案報告 (.PDF / .PPTX)</p>
+                        <p class="text-xs text-gray-400 mt-1">加密傳輸至 殷永昌 的產學資料庫</p>
+                        <input type="file" id="fileInput" class="hidden">
+                    </div>
+
+                    <div id="fileInfo" class="hidden p-4 bg-gray-50 rounded-xl flex justify-between items-center border border-black/5">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-file-contract text-xl"></i>
+                            <span id="fileName" class="text-sm font-bold"></span>
+                        </div>
+                        <button type="button" onclick="resetFile()" class="text-gray-400 hover:text-black"><i class="fas fa-times"></i></button>
+                    </div>
+
+                    <div id="uploadStatus" class="hidden">
+                        <div class="flex justify-between text-[10px] font-black mb-1">
+                            <span>專案數據同步中...</span>
+                            <span id="progressText">0%</span>
+                        </div>
+                        <div class="h-1 w-full bg-gray-100 rounded-full overflow-hidden">
+                            <div id="progressBar" class="h-full bg-black transition-all duration-300"></div>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="w-full bg-black text-white font-bold py-5 rounded-full hover:shadow-xl transition-all flex items-center justify-center gap-2">
+                        <span>正式提交成果資料</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </button>
+                </form>
+
+                <div id="successPanel" class="hidden text-center py-10 animate-up">
+                    <div class="w-20 h-20 bg-green-50 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-check-circle text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">提交成功</h3>
+                    <p class="text-gray-400 text-sm mt-2">報告已成功存檔於 殷永昌 的產學檔案庫。<br>系統已同步通知專案導師。</p>
+                    <button onclick="resetFile()" class="mt-8 text-xs font-bold border-b border-black pb-1 uppercase tracking-widest">返回</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-white py-20 border-t border-black/5">
+        <div class="max-w-7xl mx-auto px-8 text-center">
+            <div class="flex justify-center gap-8 mb-10 text-gray-400">
+                <a href="#" class="hover:text-black transition-colors">LINKEDIN</a>
+                <a href="#" class="hover:text-black transition-colors">PORTFOLIO</a>
+                <a href="#" class="hover:text-black transition-colors">CONTACT</a>
+            </div>
+            <p class="text-[10px] font-bold tracking-[0.4em] text-gray-300">
+                INDUSTRIAL MANAGEMENT × ACADEMIA COLLABORATION | 2024 YONG-CHANG
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const dropBox = document.getElementById('dropBox');
+        const fileInput = document.getElementById('fileInput');
+        const fileInfo = document.getElementById('fileInfo');
+        const fileName = document.getElementById('fileName');
+        const form = document.getElementById('projectForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const uploadStatus = document.getElementById('uploadStatus');
+        const progressBar = document.getElementById('progressBar');
+        const progressText = document.getElementById('progressText');
+        const successPanel = document.getElementById('successPanel');
+
+        dropBox.onclick = () => fileInput.click();
+
+        fileInput.onchange = () => {
+            if (fileInput.files.length) {
+                fileName.textContent = fileInput.files[0].name;
+                fileInfo.classList.remove('hidden');
+                dropBox.classList.add('hidden');
+            }
+        };
+
+        form.onsubmit = (e) => {
+            e.preventDefault();
+            if(!fileInput.files.length) return;
+
+            submitBtn.classList.add('hidden');
+            uploadStatus.classList.remove('hidden');
+
+            let p = 0;
+            const timer = setInterval(() => {
+                p += Math.random() * 15;
+                if(p >= 100) {
+                    p = 100;
+                    clearInterval(timer);
+                    setTimeout(() => {
+                        form.classList.add('hidden');
+                        successPanel.classList.remove('hidden');
+                    }, 400);
+                }
+                progressBar.style.width = p + '%';
+                progressText.textContent = Math.round(p) + '%';
+            }, 150);
+        };
+
+        function resetFile() {
+            fileInput.value = '';
+            fileInfo.classList.add('hidden');
+            dropBox.classList.remove('hidden');
+            form.classList.remove('hidden');
+            successPanel.classList.add('hidden');
+            submitBtn.classList.remove('hidden');
+            uploadStatus.classList.add('hidden');
+            progressBar.style.width = '0%';
+        }
+    </script>
+</body>
+</html>
